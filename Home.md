@@ -2,7 +2,7 @@
 Voici le sommaire de la documentation du site Web (Le marche Des Mangas)
 
 * Back-end
-  * Entités
+  * [Entités](https://github.com/garder500/bts-site/wiki/Entit%C3%A9s)
      * Artiste ([artiste.php](https://github.com/garder500/bts-site/blob/master/src/entity/artiste.php))
      * Auteur ([auteur.php](https://github.com/garder500/bts-site/blob/master/src/entity/auteur.php))
      * Avis ([avis.php](https://github.com/garder500/bts-site/blob/master/src/entity/avis.php))
